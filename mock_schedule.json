@@ -1,0 +1,23 @@
+[
+  {
+    "id": "evt_1",
+    "title": "Daily Standup",
+    "start": "09:00",
+    "end": "09:30",
+    "priority": "High"
+  },
+  {
+    "id": "evt_2",
+    "title": "1:1 with Bob",
+    "start": "10:00",
+    "end": "10:30",
+    "priority": "Low"
+  },
+  {
+    "id": "evt_3",
+    "title": "Team Lunch",
+    "start": "12:00",
+    "end": "13:00",
+    "priority": "Medium"
+  }
+]
